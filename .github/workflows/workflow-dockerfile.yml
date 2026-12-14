@@ -29,6 +29,7 @@ jobs:
           IMAGE=ghcr.io/${{ github.repository_owner }}/api-pedidos:${{ github.sha }}
           docker build \
             --build-arg GH_PACKAGES_TOKEN \
+            --label "org.opencontainers.image.source=https://github.com/${{ github.repository }}" \
             -t "$IMAGE" \
             aplicacao-de-vendas
             docker push "$IMAGE"
