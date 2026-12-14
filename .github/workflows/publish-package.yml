@@ -25,3 +25,9 @@ jobs:
       - name: Install and test
         working-directory:
         run: npm ci && npm test || echo "No tests yet"
+
+      - name: Publish to GitHub Packages
+        working-directory: api-calculadora
+        env: 
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm publish
