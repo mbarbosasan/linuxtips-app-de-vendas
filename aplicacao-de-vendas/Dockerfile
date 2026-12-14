@@ -5,9 +5,8 @@ RUN npm config set //npm.pkg.github.com/ :_ authToken=${NODE_AUTH_TOKEN} \
   && npm config set @mbarbosasan:registry=https://npm.pkg.github.com
 
 WORKDIR /app
-
 COPY package*.json ./
-RUN npm ci --only=production
+RUN npm install --package-lock-only --ignore-scripts && npm ci --only=production
 
 COPY . .
 EXPOSE 3000
