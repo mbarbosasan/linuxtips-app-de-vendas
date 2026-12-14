@@ -1,5 +1,5 @@
 {
-  "name": "@fabiobartoli/calculadora",
+  "name": "@mbarbosasan/calculadora",
   "version": "1.0.0",
   "main": "src/soma.js",
   "license": "MIT",
