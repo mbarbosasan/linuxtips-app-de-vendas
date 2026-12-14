@@ -29,4 +29,4 @@ jobs:
 
       - name: Run a smoke test
         working-directory: aplicacao-de-vendas
-        run: node -e "console.log('2+3 =', require('@<USER_OR_ORG>/calculadora')(2,3))"
+        run: node -e "console.log('2+3 =', require('@mbarbosasan/calculadora')(2,3))"
