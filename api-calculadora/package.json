@@ -1,0 +1,9 @@
+{
+  "name": "@fabiobartoli/calculadora",
+  "version": "1.0.0",
+  "main": "src/soma.js",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
